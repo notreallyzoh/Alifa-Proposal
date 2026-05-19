@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Architecture Proposal: Alifa Platform Core</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <style>
+        /* Moodboard Color Configuration integration */
+        :root {
+            --alifa-canvas: #FFFFE5;       /* Moodboard Off-White Base */
+            --alifa-midnight: #050816;     /* Moodboard Deep Midnight Core */
+            --alifa-text-muted: #4A5568;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--alifa-canvas);
+            color: var(--alifa-midnight);
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .slide {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 5rem 2rem;
+            border-bottom: 1px solid rgba(5, 8, 22, 0.08);
+        }
+        .bg-alifa-midnight {
+            background-color: var(--alifa-midnight);
+        }
+        .text-alifa-canvas {
+            color: var(--alifa-canvas);
+        }
+        .border-alifa-midnight {
+            border-color: var(--alifa-midnight);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="fixed top-0 left-0 w-full bg-white/40 backdrop-blur-md z-50 border-b border-slate-200/40 px-8 py-4 flex justify-between items-center">
+        <div class="text-xs font-mono tracking-widest uppercase text-slate-600 font-semibold">Alifa Core Architecture</div>
+        <div class="text-xs font-mono text-slate-500">SS26 Commercial & Systems Layout • Dubai</div>
+    </header>
+
+    <section class="slide bg-alifa-midnight text-alifa-canvas relative overflow-hidden px-6 md:px-16">
+        <div class="max-w-5xl mx-auto z-10 space-y-6 w-full">
+            <span class="text-xs font-mono tracking-widest uppercase text-slate-400 block reveal-type">ECOM Proposal</span>
+            <h1 class="text-6xl md:text-8xl font-serif tracking-tight leading-none reveal-type">Alifa Platform Core</h1>
+            <p class="text-xl md:text-2xl font-light text-slate-300 max-w-3xl leading-relaxed reveal-type">
+                An independent digital ecosystem engineered to present garments shaped through memory, texture, and motion. Built to preserve complete brand sovereignty with zero recurring subscription platform taxes.
+            </p>
+            <div class="pt-8 flex flex-wrap gap-8 text-xs font-mono text-slate-400 uppercase tracking-wider reveal-type">
+                <div><i class="fa-solid fa-compass-drafting text-white mr-2"></i> Crafted by Adaline</div>
+                <div><i class="fa-solid fa-gem text-white mr-2"></i> Tailored User Journeys</div>
+                <div><i class="fa-solid fa-wand-magic-sparkles text-white mr-2"></i> Cinematic Micro-Interactions</div>
+            </div>
+        </div>
+        <div class="absolute right-0 bottom-0 w-1/3 h-1/3 border-t border-l border-white/5 opacity-40"></div>
+    </section>
+
+    <section class="slide">
+        <div class="max-w-5xl mx-auto w-full space-y-12">
+            <div class="space-y-3">
+                <span class="text-xs font-mono tracking-widest uppercase text-slate-400">01 / Digital Sovereignty</span>
+                <h2 class="text-4xl md:text-5xl font-serif tracking-tight">The Luxury Experience Engine</h2>
+                <div class="w-16 h-[1px] bg-slate-900 mt-2"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-slate-700 font-light leading-relaxed text-base">
+                    <p>
+                        Mass-market e-commerce cookie-cutter templates force high-end fashion brands into rigid grids and cookie-cutter checkout workflows. To capture the tactile elegance of the <strong>Alifa SS26 collection</strong>, our engineering mimics an physical atelier.
+                    </p>
+                    <p>
+                        We have collapsed the administration dashboard and the user-facing boutique into a single, unmanaged private engine. This gives you total creative freedom over your presentation layer—meaning lookbooks, immersive full-screen media drops, and editorial motion will feel completely seamless, loading with immediate speed.
+                    </p>
+                    <div class="p-4 border-l-2 border-slate-900 font-normal text-sm bg-stone-100/50 text-slate-900">
+                        <i class="fa-solid fa-chess-queen mr-2"></i> <strong>Sovereign Utility:</strong> You own the digital storefront property entirely. No unexpected software app store fee hikes, no generic styling, and absolute protection for your customer relationships.
+                    </div>
+                </div>
+                
+                <div class="border border-slate-900/10 rounded-xl p-8 bg-white/60 shadow-sm space-y-6">
+                    <div class="text-xs font-mono uppercase text-slate-400 tracking-widest">Brand Utility Pipeline</div>
+                    <div class="flex flex-col gap-4">
+                        <div class="p-4 rounded-md bg-slate-950 text-white flex gap-4 items-center border-l-4 border-stone-200">
+                            <div class="text-xl"><i class="fa-solid fa-eye text-stone-300"></i></div>
+                            <div>
+                                <h4 class="font-medium text-sm">Visual Perfection</h4>
+                                <p class="text-xs text-slate-400 font-light">Every pixel conforms to the off-white and deep midnight palette constraints automatically.</p>
+                            </div>
+                        </div>
+                        <div class="p-4 rounded-md bg-slate-900 text-white flex gap-4 items-center border-l-4 border-stone-400">
+                            <div class="text-xl"><i class="fa-solid fa-bolt text-stone-300"></i></div>
+                            <div>
+                                <h4 class="font-medium text-sm">Frictionless Checkout</h4>
+                                <p class="text-xs text-slate-400 font-light">Custom Apple Pay and localized GCC payment fields keep purchase conversion smooth and unhurried.</p>
+                            </div>
+                        </div>
+                        <div class="p-4 rounded-md bg-stone-50 border border-slate-200 text-slate-900 flex gap-4 items-center">
+                            <div class="text-xl text-slate-500"><i class="fa-solid fa-chart-line"></i></div>
+                            <div>
+                                <h4 class="font-medium text-sm text-slate-900">True Analytics Data</h4>
+                                <p class="text-xs text-slate-500 font-light">Direct client engagement and sales patterns are logged explicitly to your private secure vault.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide bg-stone-100/40">
+        <div class="max-w-5xl mx-auto w-full space-y-12">
+            <div class="space-y-3">
+                <span class="text-xs font-mono tracking-widest uppercase text-slate-400">02 / Cinematic Tech Core</span>
+                <h2 class="text-4xl md:text-5xl font-serif tracking-tight">The Mechanics of Motion</h2>
+                <div class="w-16 h-[1px] bg-slate-900 mt-2"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white border border-slate-900/5 p-8 rounded-xl space-y-4 shadow-sm animate-card">
+                    <div class="w-8 h-8 rounded-full bg-slate-950 text-white flex items-center justify-center text-xs"><i class="fa-solid fa-wind"></i></div>
+                    <h3 class="font-medium text-lg tracking-tight">Instant Server Rendering</h3>
+                    <p class="text-sm text-slate-500 font-light leading-relaxed">Images do not shift, glitch, or buffer lazily. The application acts with instant response times, maintaining a calm, premium digital gallery behavior across all devices.</p>
+                </div>
+                <div class="bg-white border border-slate-900/5 p-8 rounded-xl space-y-4 shadow-sm animate-card">
+                    <div class="w-8 h-8 rounded-full bg-slate-950 text-white flex items-center justify-center text-xs"><i class="fa-solid fa-lock"></i></div>
+                    <h3 class="font-medium text-lg tracking-tight">Atelier Inventory Security</h3>
+                    <p class="text-sm text-slate-500 font-light leading-relaxed">Advanced data locking frameworks prevent accidental over-selling during limited, exclusive drop windows. Price points are protected securely away from browser tampering layers.</p>
+                </div>
+                <div class="bg-white border border-slate-900/5 p-8 rounded-xl space-y-4 shadow-sm animate-card">
+                    <div class="w-8 h-8 rounded-full bg-slate-950 text-white flex items-center justify-center text-xs"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3 class="font-medium text-lg tracking-tight">GSAP Micro-Animations</h3>
+                    <p class="text-sm text-slate-500 font-light leading-relaxed">Dynamic scroll triggers gently ease collection elements and lookbook segments into alignment as the user navigates, guiding the eye subtly across fabric details.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide">
+        <div class="max-w-5xl mx-auto w-full space-y-12">
+            <div class="space-y-3">
+                <span class="text-xs font-mono tracking-widest uppercase text-slate-400">03 / GCC Integration</span>
+                <h2 class="text-4xl md:text-5xl font-serif tracking-tight">Tailored Middle Eastern Logistics</h2>
+                <div class="w-16 h-[1px] bg-slate-900 mt-2"></div>
+            </div>
+
+            <div class="bg-white border border-slate-900/10 rounded-xl p-8 shadow-sm space-y-6">
+                <p class="text-slate-600 font-light max-w-3xl text-base leading-relaxed">
+                    The platform links directly with premium regional transaction conduits optimized for Dubai and the GCC (including <strong>Checkout.com, Tap Payments, or Stripe UAE</strong>). This ensures complete ease of use for international and domestic collectors.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pt-4">
+                    <div class="p-6 border border-slate-100 rounded-md bg-stone-50/60 space-y-2">
+                        <div class="text-xl text-slate-950"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h4 class="font-medium text-sm uppercase font-mono text-slate-800">Native Apple Pay</h4>
+                        <p class="text-xs text-slate-500 font-light leading-relaxed">Biometric confirmation allows users to buy luxury drops in a single tap right from their phone screens, minimizing abandoned shopping carts.</p>
+                    </div>
+                    <div class="p-6 border border-slate-100 rounded-md bg-stone-50/60 space-y-2">
+                        <div class="text-xl text-slate-950"><i class="fa-solid fa-envelope-open-text"></i></div>
+                        <h4 class="font-medium text-sm uppercase font-mono text-slate-800">Custom Transaction Mail</h4>
+                        <p class="text-xs text-slate-500 font-light leading-relaxed">Automated invoice layouts and shipping updates fire immediately from your bespoke corporate account address (<span class="font-mono text-xs">hello@alifa.com</span>).</p>
+                    </div>
+                    <div class="p-6 border border-slate-100 rounded-md bg-stone-50/60 space-y-2">
+                        <div class="text-xl text-slate-950"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                        <h4 class="font-medium text-sm uppercase font-mono text-slate-800">Fulfillment Mapping</h4>
+                        <p class="text-xs text-slate-500 font-light leading-relaxed">Order lists update immediately inside your private control room, providing clear inventory tracking data for smooth courier dispatches.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide bg-stone-100/40">
+        <div class="max-w-5xl mx-auto w-full space-y-12">
+            <div class="space-y-3">
+                <span class="text-xs font-mono tracking-widest uppercase text-slate-400">04 / Financial Outline</span>
+                <h2 class="text-4xl md:text-5xl font-serif tracking-tight">Project Commercial Structure</h2>
+                <div class="w-16 h-[1px] bg-slate-900 mt-2"></div>
+            </div>
+
+            <div class="overflow-x-auto border border-slate-900/10 rounded-xl bg-white shadow-sm">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-slate-950 text-white text-xs font-mono uppercase tracking-wider">
+                            <th class="p-5 pl-6">Investment Pillar</th>
+                            <th class="p-5">Billing Frequency</th>
+                            <th class="p-5">Overhead (AED)</th>
+                            <th class="p-5 pr-6">Value & Scope Parameters</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm divide-y divide-slate-100 text-slate-600 font-light">
+                        <tr>
+                            <td class="p-5 pl-6 font-medium text-slate-950">Branding & Ecom Platform Development</td>
+                            <td class="p-5 font-mono text-xs text-amber-600 font-medium">One-Time Capital Outlay</td>
+                            <td class="p-5 text-slate-950 font-semibold">AED 7,480</td>
+                            <td class="p-5 pr-6">Bespoke UI generation matching the Archive Craft guidelines. Complete programming setup of Next.js checkout routes, admin suite config, and system asset packaging.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 pl-6 font-medium text-slate-950">Cloud Infrastructure Core</td>
+                            <td class="p-5 font-mono text-xs">Monthly Server Maintenance</td>
+                            <td class="p-5 text-slate-950 font-medium">AED 37 – 92 <span class="text-xs text-slate-400 font-light">/ mo</span></td>
+                            <td class="p-5 pr-6">Direct unmanaged private virtual hardware resources (Linux node, high-speed Cloudflare file storage, corporate email delivery routers). Scaled based on store traffic volume.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 pl-6 font-medium text-slate-950">Yearly Maintenance Retainer</td>
+                            <td class="p-5 font-mono text-xs">Annual Fixed Investment</td>
+                            <td class="p-5 text-slate-950 font-medium">AED 1,320 – 1,760 <span class="text-xs text-slate-400 font-light">/ yr</span></td>
+                            <td class="p-5 pr-6">Continuous database security health checks, structural updates to framework models, system asset backup checks, and operational code runtime monitoring.</td>
+                        </tr>
+                        <tr class="bg-stone-50 text-slate-900 font-medium text-base">
+                            <td class="p-5 pl-6" colspan="2">Strategic Financial Advantage</td>
+                            <td class="p-5 text-slate-950 font-normal" colspan="2">
+                                <span class="font-semibold text-slate-950 text-sm uppercase tracking-wider font-mono bg-slate-200/60 px-3 py-1 rounded">
+                                    <i class="fa-solid fa-ban mr-1"></i> Zero Revenue Percent Taxes
+                                </span> 
+                                <span class="text-xs text-slate-500 font-light ml-2">Unlike mainstream corporate software platforms, this code structure demands no platform cut of your sales.</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide bg-alifa-midnight text-alifa-canvas text-center relative overflow-hidden">
+        <div class="max-w-3xl mx-auto space-y-6 px-4 z-10">
+            <h2 class="text-5xl md:text-7xl font-serif tracking-tight">Future Garments. Sovereign Code.</h2>
+            <p class="text-slate-400 font-light max-w-lg mx-auto text-base">An elegant engineering strategy built to match your design system aesthetics, prioritizing speed, ownership, and zero platform dependencies.</p>
+            <div class="pt-6">
+                <span class="inline-block border border-stone-200/20 bg-white/5 px-6 py-2 rounded-full text-slate-300 font-mono text-xs tracking-widest uppercase">
+                    Architecture Alignment Locked • SS26 Strategy
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Initialize ScrollTrigger Core Extensions
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Slide 1 text entrance effects
+        gsap.from(".reveal-type", {
+            opacity: 0,
+            y: 35,
+            duration: 1.2,
+            stagger: 0.12,
+            ease: "power4.out"
+        });
+
+        // Slide 3 element cards reveal triggers
+        gsap.from(".animate-card", {
+            scrollTrigger: {
+                trigger: ".animate-card",
+                start: "top 85%",
+                toggleActions: "play none none none"
+            },
+            opacity: 0,
+            y: 40,
+            duration: 0.8,
+            stagger: 0.18,
+            ease: "power3.out"
+        });
+    </script>
+</body>
+</html>
